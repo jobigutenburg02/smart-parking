@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Lane video</title>
+  <link rel="stylesheet" href="player.css">
+</head>
+<body>
+  <div id="frame">
+    <div id="stage">
+      <video id="video" muted playsinline preload="auto"></video>
+      <canvas id="overlay"></canvas>
+      <div id="handles" hidden></div>
+    </div>
+    <div id="message"></div>
+    <div id="toast" role="status" hidden></div>
+    <div id="chips"><div id="chip" hidden></div><div id="gate" hidden></div></div>
+  </div>
+  <div class="row">
+    <button id="play" type="button" disabled>Play</button>
+    <button id="stop" type="button" disabled>Stop</button>
+    <div id="seek">
+      <canvas id="track"></canvas>
+      <input id="position" type="range" min="0" max="1" step="0.01" value="0" aria-label="Video position" disabled>
+    </div>
+    <span id="time">0:00 / 0:00</span>
+    <select id="rate" aria-label="Playback speed">
+      <option value="0.5">0.5x</option><option value="1" selected>1x</option>
+      <option value="1.5">1.5x</option><option value="2">2x</option>
+    </select>
+  </div>
+  <div class="row" id="inference">
+    <button id="run" type="button" class="primary" disabled>Start inference</button>
+    <select id="mode" aria-label="Inference mode">
+      <option value="live" selected>Live, follows playback</option>
+      <option value="analysis">Full analysis, every sampled frame</option>
+    </select>
+    <span id="status" role="status"></span>
+    <button id="edit" type="button" disabled>Edit zone</button>
+    <label><input id="show" type="checkbox" checked> Overlay</label>
+  </div>
+  <div class="row" id="editor" hidden>
+    <span id="hint">Drag the corners around the area where plates should be read. Arrow keys move the selected handle.</span>
+    <button id="reset" type="button">Reset</button>
+    <button id="cancel" type="button">Cancel</button>
+    <button id="save" type="button" class="primary">Save zone</button>
+  </div>
+  <div id="vehicles" hidden><h2>VEHICLES</h2><div id="list"></div></div>
+  <script src="player.js"></script>
+</body>
+</html>

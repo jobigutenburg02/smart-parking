@@ -1,0 +1,36 @@
+# Environments and caches
+.venv/
+.venv-*/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+
+# Editor and tool files
+.init
+.github/modernize/
+.streamlit/secrets.toml
+
+# Local data: real parking records, the 373 MB dataset, and your own clips
+smart_parking/data/*.db
+smart_parking/data/*.db-*
+smart_parking/data/lane_layouts.json
+smart_parking/data/backups/
+smart_parking/data/cache/
+smart_parking/data/plate_detector/*/
+smart_parking/samples/*
+!smart_parking/samples/README.md
+smart_parking.zip
+smart_parking_for_github.zip
+
+# Training output: keep metrics; the trained weights are in smart_parking/models
+smart_parking/runs/**/*.jpg
+smart_parking/runs/**/weights/
+smart_parking/runs/detect/val/
+smart_parking/runs/detect/runs/plate_detector/smoke_test/
+
+# Downloaded automatically when training starts
+smart_parking/yolov8n.pt
+
+# Personal notes
+RESUME.md

@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Performance</title>
+  <link rel="stylesheet" href="performance.css">
+</head>
+<body>
+  <main>
+    <header><h2>PERFORMANCE</h2><p id="devices"></p></header>
+    <p id="empty">Start inference to measure performance.</p>
+    <div id="content" hidden>
+      <div id="tiles"></div>
+      <div id="meters"></div>
+      <div id="charts">
+        <figure id="latency"><figcaption>Inference time per frame <span>ms, by position in the video</span></figcaption>
+          <svg role="img" aria-label="Inference time per analyzed frame"></svg><div class="tip" hidden></div>
+          <details><summary>Show as table</summary><table></table></details></figure>
+        <figure id="load"><figcaption>Processor use <span>% of capacity, last 2 minutes</span></figcaption>
+          <div class="legend"></div>
+          <svg role="img" aria-label="CPU and GPU use over time"></svg><div class="tip" hidden></div>
+          <details><summary>Show as table</summary><table></table></details></figure>
+      </div>
+    </div>
+  </main>
+  <script src="performance.js"></script>
+</body>
+</html>

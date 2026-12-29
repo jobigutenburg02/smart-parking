@@ -1,0 +1,25 @@
+# Direct dependencies of the smart parking app (Python 3.10, Linux / WSL2).
+# Install with the override file, which keeps a single OpenCV build:
+#   uv pip install -r requirements.txt --override overrides.txt
+# Exact versions of everything, including indirect packages: requirements.lock.txt
+
+# Interface
+streamlit==1.65.0
+streamlit-webrtc==0.79.1            # optional webcam page (camera_test.py)
+
+# Models
+torch==2.14.1
+torchvision==0.29.2
+ultralytics-opencv-headless==8.4.264
+paddlepaddle==3.3.1
+paddleocr==3.8.0
+
+# Video and measurements
+av==17.1.0
+opencv-contrib-python==5.1.0.95
+numpy==2.2.6
+psutil==7.1.0
+nvidia-ml-py==13.620.70
+
+# Tests
+pytest==9.2.0

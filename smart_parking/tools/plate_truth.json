@@ -1,0 +1,437 @@
+{
+ "about": "72 plates drawn at random (seed 20261228) from the test split, at least 60 px wide. Text was read by eye before running any model. A null plate was blurred, covered or ambiguous.",
+ "plates": [
+  {
+   "image": "rotatengoaigiao3_jpg.rf.3c26e3767e87574db74949832d4e0c59.jpg",
+   "row": 0,
+   "plate": null,
+   "lines": null
+  },
+  {
+   "image": "CarLongPlateGen585_jpg.rf.6c01ab0105b75cce1d5ced5e4a8095c7.jpg",
+   "row": 0,
+   "plate": null,
+   "lines": null
+  },
+  {
+   "image": "xemay416_jpg.rf.a8fc7244c58a8fcf0c4c6a1a55b49cc1.jpg",
+   "row": 0,
+   "plate": "51V44579",
+   "lines": 2
+  },
+  {
+   "image": "xemay2204_jpg.rf.46aaa56f0e6c5647b03dabc1b47f1103.jpg",
+   "row": 0,
+   "plate": "48B128807",
+   "lines": 2
+  },
+  {
+   "image": "xemay2260_jpg.rf.18e57400f5625455e746dc7c39969d13.jpg",
+   "row": 0,
+   "plate": "59N176654",
+   "lines": 2
+  },
+  {
+   "image": "CarLongPlateGen3589_jpg.rf.db8faf4d854c56680afd4dc67feac2f0.jpg",
+   "row": 0,
+   "plate": "51F22029",
+   "lines": 1
+  },
+  {
+   "image": "CarLongPlateGen626_jpg.rf.60d484688e4c14e97a67f3fe918420dd.jpg",
+   "row": 0,
+   "plate": null,
+   "lines": null
+  },
+  {
+   "image": "xemay1573_jpg.rf.6f687dd8523ec67cd10e2f753be9c26b.jpg",
+   "row": 0,
+   "plate": "59B133872",
+   "lines": 2
+  },
+  {
+   "image": "CarLongPlateGen3277_jpg.rf.446d78bed75b4b40dd0073cb755efc4d.jpg",
+   "row": 0,
+   "plate": "51F07568",
+   "lines": 1
+  },
+  {
+   "image": "CarLongPlate405_jpg.rf.bb650506d744c427aa5afc09abe2ac9e.jpg",
+   "row": 0,
+   "plate": "51F06532",
+   "lines": 1
+  },
+  {
+   "image": "CarLongPlate660_jpg.rf.6b38f1cd4b392048a9823949dac6d735.jpg",
+   "row": 0,
+   "plate": "51F59881",
+   "lines": 1
+  },
+  {
+   "image": "002519f868563098_jpg.rf.d83ae33a71fadcc99cf1689295989309.jpg",
+   "row": 0,
+   "plate": "YUR678S",
+   "lines": 1
+  },
+  {
+   "image": "CarLongPlateGen1973_jpg.rf.6882e3e58d6cb1e814d08f02b70a129c.jpg",
+   "row": 0,
+   "plate": "51G20536",
+   "lines": 1
+  },
+  {
+   "image": "xemay1158_jpg.rf.da05a121a1bf88430441b2db4d8ecec2.jpg",
+   "row": 0,
+   "plate": "50DC3878",
+   "lines": 2
+  },
+  {
+   "image": "pic_748_jpg.rf.2924c98161d576e5abfe42d876cc4815.jpg",
+   "row": 0,
+   "plate": null,
+   "lines": null
+  },
+  {
+   "image": "xemay1459_jpg.rf.3d9f6d0792372eda406707b4c603ad62.jpg",
+   "row": 0,
+   "plate": "63V50914",
+   "lines": 2
+  },
+  {
+   "image": "Cars289_png_jpg.rf.36d4fd0747fd81320cbd201db23b64e5.jpg",
+   "row": 0,
+   "plate": "S32H",
+   "lines": 1
+  },
+  {
+   "image": "xemayBigPlate197_jpg.rf.34273a40641db6cb8c8b3f2f9db17025.jpg",
+   "row": 0,
+   "plate": "65N24474",
+   "lines": 2
+  },
+  {
+   "image": "CarLongPlateGen3245_jpg.rf.816e0e82a0786215ed4a41c72264db36.jpg",
+   "row": 0,
+   "plate": "51F06609",
+   "lines": 1
+  },
+  {
+   "image": "CarLongPlateGen1711_jpg.rf.993c19b64e1a03436181f61cdd1d38ef.jpg",
+   "row": 0,
+   "plate": "51F88270",
+   "lines": 1
+  },
+  {
+   "image": "CarLongPlateGen3507_jpg.rf.d08afab8fb5a9832ef8df2aa9cfb71a6.jpg",
+   "row": 0,
+   "plate": "51C59323",
+   "lines": 1
+  },
+  {
+   "image": "CarLongPlateGen2016_jpg.rf.0b964bd698ee01076e2159dcaf55a6c4.jpg",
+   "row": 0,
+   "plate": "51F68784",
+   "lines": 1
+  },
+  {
+   "image": "CarLongPlateGen340_jpg.rf.8eb328731f7674cf87cb965d2e59a772.jpg",
+   "row": 0,
+   "plate": null,
+   "lines": null
+  },
+  {
+   "image": "xemay966_jpg.rf.a7041265d358ea39ae6fdab8842af4ec.jpg",
+   "row": 0,
+   "plate": "59V233522",
+   "lines": 2
+  },
+  {
+   "image": "xemay784_jpg.rf.5ebac3b775facb5380962ef511d1ce2e.jpg",
+   "row": 0,
+   "plate": "54H14882",
+   "lines": 2
+  },
+  {
+   "image": "CarLongPlateGen555_jpg.rf.668d4a10a1989cb8323a06489cc953d1.jpg",
+   "row": 0,
+   "plate": null,
+   "lines": null
+  },
+  {
+   "image": "IMG_7039-conv_jpeg_jpg.rf.7d75de8e57ff7573f8f9dd0c10135cba.jpg",
+   "row": 0,
+   "plate": "HFT198A",
+   "lines": 1
+  },
+  {
+   "image": "xemay274_jpg.rf.f49646d1923f8388aad49b5583c0d488.jpg",
+   "row": 0,
+   "plate": null,
+   "lines": null
+  },
+  {
+   "image": "CarLongPlateGen2126_jpg.rf.1bf01529be2b47c026da30e2dca61101.jpg",
+   "row": 0,
+   "plate": "51A01204",
+   "lines": 1
+  },
+  {
+   "image": "CarLongPlate50_jpg.rf.423ac5c350b40f988ffbd4ba115549b2.jpg",
+   "row": 0,
+   "plate": "51F07973",
+   "lines": 1
+  },
+  {
+   "image": "CarLongPlateGen1053_jpg.rf.78f3360883ee428880594e1bd070b223.jpg",
+   "row": 0,
+   "plate": "51G49539",
+   "lines": 1
+  },
+  {
+   "image": "CarLongPlate923_jpg.rf.0f259a9b78799a4d981ca39421d9cc4a.jpg",
+   "row": 0,
+   "plate": "51A72110",
+   "lines": 1
+  },
+  {
+   "image": "CarLongPlateGen3022_jpg.rf.dbbdcac26c7c40bae3067cbbaeec6fca.jpg",
+   "row": 0,
+   "plate": "51G44313",
+   "lines": 1
+  },
+  {
+   "image": "pic_206_jpg.rf.b5aacf7db7912f81f78b6db6645a4234.jpg",
+   "row": 0,
+   "plate": null,
+   "lines": null
+  },
+  {
+   "image": "xemay1842_jpg.rf.49c56de5ea9ab430dd243caf6fae7ef2.jpg",
+   "row": 0,
+   "plate": "52Z79752",
+   "lines": 2
+  },
+  {
+   "image": "xemay787_jpg.rf.62c4132704643d10eee628c1709bbe53.jpg",
+   "row": 0,
+   "plate": "95H112178",
+   "lines": 2
+  },
+  {
+   "image": "CarLongPlateGen3621_jpg.rf.1e3adbdc19cbcd84e9c244c3a77a1a84.jpg",
+   "row": 0,
+   "plate": "51A69172",
+   "lines": 1
+  },
+  {
+   "image": "xemay1470_jpg.rf.248a9f04d9596430c49c155732155fbd.jpg",
+   "row": 0,
+   "plate": "52S24832",
+   "lines": 2
+  },
+  {
+   "image": "CarLongPlateGen2764_jpg.rf.32e48c9a7bbec4d345e8254a09455603.jpg",
+   "row": 0,
+   "plate": "51A55433",
+   "lines": 1
+  },
+  {
+   "image": "CarLongPlateGen3083_jpg.rf.be6974a92759cbd53f37e1023c8cf6a0.jpg",
+   "row": 0,
+   "plate": "51G51332",
+   "lines": 1
+  },
+  {
+   "image": "xemay431_jpg.rf.ac6be110d29c1e8e92bfc5c4726ad737.jpg",
+   "row": 0,
+   "plate": "59S138731",
+   "lines": 2
+  },
+  {
+   "image": "CarLongPlateGen2729_jpg.rf.f12194d799ea3e0a10a976bc80b40093.jpg",
+   "row": 0,
+   "plate": "48A05177",
+   "lines": 1
+  },
+  {
+   "image": "pic_374_jpg.rf.7a90b76bcb9d36c5b9b817a8084b9ba0.jpg",
+   "row": 0,
+   "plate": null,
+   "lines": null
+  },
+  {
+   "image": "CarLongPlateGen2212_jpg.rf.86a4322ce09c5ba6d99870c9ed52cb01.jpg",
+   "row": 0,
+   "plate": "51G42971",
+   "lines": 1
+  },
+  {
+   "image": "CarLongPlateGen2794_jpg.rf.a6390ad87d86c6a3be213f8450386eb3.jpg",
+   "row": 0,
+   "plate": "51F04877",
+   "lines": 1
+  },
+  {
+   "image": "pic_543_jpg.rf.8b270d677de1c94a0dc016b3b3ea8363.jpg",
+   "row": 0,
+   "plate": null,
+   "lines": null
+  },
+  {
+   "image": "CarLongPlateGen1747_jpg.rf.718e08dc74fc494d3a18173281596a2c.jpg",
+   "row": 0,
+   "plate": "62A05195",
+   "lines": 1
+  },
+  {
+   "image": "cropquandoi31_jpg.rf.d3cc901f426ad96516666f9649fc1f25.jpg",
+   "row": 0,
+   "plate": null,
+   "lines": null
+  },
+  {
+   "image": "rotatequandoi0_jpg.rf.6f452c3caf4c57937ffe32e5c3ea2484.jpg",
+   "row": 0,
+   "plate": null,
+   "lines": null
+  },
+  {
+   "image": "xemay850_jpg.rf.f9d356a9bab2b10501a93cbc4bffd170.jpg",
+   "row": 0,
+   "plate": "59P183738",
+   "lines": 2
+  },
+  {
+   "image": "xemay1367_jpg.rf.05284cf965359dbdba4a7fc98b27b7ac.jpg",
+   "row": 0,
+   "plate": "59X297772",
+   "lines": 2
+  },
+  {
+   "image": "CarLongPlate726_jpg.rf.eb6da4d635e5a9ecb441491051142517.jpg",
+   "row": 0,
+   "plate": "51G51332",
+   "lines": 1
+  },
+  {
+   "image": "CP_Blog_Image_2018_License_EVSROCK_jpg.rf.eb063dc5c0b339d5251b11a1b7f522b4.jpg",
+   "row": 0,
+   "plate": "EVSROCK",
+   "lines": 1
+  },
+  {
+   "image": "CarLongPlateGen3076_jpg.rf.18cb513babfdfeb097b30ea2aa1efe98.jpg",
+   "row": 0,
+   "plate": "51A72110",
+   "lines": 1
+  },
+  {
+   "image": "CarLongPlateGen1740_jpg.rf.0948c3b982b89881bc7959de67e367d0.jpg",
+   "row": 0,
+   "plate": "51F44614",
+   "lines": 1
+  },
+  {
+   "image": "CarLongPlateGen2690_jpg.rf.2e6ece39947acdea3a8534887010d858.jpg",
+   "row": 0,
+   "plate": "51F22261",
+   "lines": 1
+  },
+  {
+   "image": "pic_361_jpg.rf.e885540159606bffb3d85a4efde89f1c.jpg",
+   "row": 1,
+   "plate": null,
+   "lines": null
+  },
+  {
+   "image": "CarLongPlate291_jpg.rf.8a93ba57cd50e6419e1d2d088fc0e2a9.jpg",
+   "row": 0,
+   "plate": "51G51332",
+   "lines": 1
+  },
+  {
+   "image": "CarLongPlateGen1387_jpg.rf.da1c4f40a82dc4cd158beb31e2311b14.jpg",
+   "row": 0,
+   "plate": "51A16598",
+   "lines": 1
+  },
+  {
+   "image": "xemay1983_jpg.rf.02271ed7575bb12faac0b6b2d504e34c.jpg",
+   "row": 0,
+   "plate": "60B736638",
+   "lines": 2
+  },
+  {
+   "image": "BB8986_jpg.rf.8d1e305e87cfb63d42908e82cabb472f.jpg",
+   "row": 0,
+   "plate": "BB8986",
+   "lines": 1
+  },
+  {
+   "image": "pic_666_jpg.rf.375aacc7ec9335a5e07cd14c589707c1.jpg",
+   "row": 0,
+   "plate": "W4614W",
+   "lines": 1
+  },
+  {
+   "image": "pic_706_jpg.rf.8193cd7d7a9f5433280181191122cf28.jpg",
+   "row": 0,
+   "plate": null,
+   "lines": null
+  },
+  {
+   "image": "CarLongPlate537_jpg.rf.28631264022cd6ec6558fc81f53460b5.jpg",
+   "row": 0,
+   "plate": "51F07973",
+   "lines": 1
+  },
+  {
+   "image": "CarLongPlateGen1720_jpg.rf.0106497ec66b52f12cce090d1c38ae2f.jpg",
+   "row": 0,
+   "plate": "61A22959",
+   "lines": 1
+  },
+  {
+   "image": "CarLongPlateGen3287_jpg.rf.79111bf697cdf33565c5052804ee4261.jpg",
+   "row": 0,
+   "plate": "51F74776",
+   "lines": 1
+  },
+  {
+   "image": "xemay1730_jpg.rf.4a3629a1b35aeb7dd02bab97a214cf7e.jpg",
+   "row": 0,
+   "plate": "59C156086",
+   "lines": 2
+  },
+  {
+   "image": "CarLongPlateGen3768_jpg.rf.7a6e219c6b7502e2c74e6d7601cef127.jpg",
+   "row": 0,
+   "plate": "51F15585",
+   "lines": 1
+  },
+  {
+   "image": "xemay641_jpg.rf.0428ab5f70ebd351237944151a3be385.jpg",
+   "row": 0,
+   "plate": "79C122177",
+   "lines": 2
+  },
+  {
+   "image": "CarLongPlateGen1183_jpg.rf.e4d333585b4510a9f69dfcb698f74cf9.jpg",
+   "row": 0,
+   "plate": "51F22261",
+   "lines": 1
+  },
+  {
+   "image": "xemay2408_jpg.rf.d360922821773d31574fa45f6d5d2b89.jpg",
+   "row": 0,
+   "plate": "68X121002",
+   "lines": 2
+  },
+  {
+   "image": "CarLongPlate307_jpg.rf.b34a88701599965a384c8b49d67cfe73.jpg",
+   "row": 0,
+   "plate": "51A77529",
+   "lines": 1
+  }
+ ]
+}

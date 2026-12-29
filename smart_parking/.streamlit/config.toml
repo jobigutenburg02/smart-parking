@@ -1,0 +1,22 @@
+[server]
+address = "localhost"        # keep the demo off the local network
+maxUploadSize = 500          # MB
+# Rescanning PyTorch's thousands of modules after every page update doubled load
+# time. Set to "poll" while editing code, or restart the app after a change.
+fileWatcherType = "none"
+
+[runner]
+# Streamlit forces a full garbage collection after every page update. With the
+# model libraries loaded that costs up to 0.2 s, several times a second during a
+# run. Python still collects garbage on its own schedule.
+postScriptGC = false
+
+[browser]
+gatherUsageStats = false
+
+[theme]
+base = "dark"
+primaryColor = "#12b7e7"
+backgroundColor = "#070b10"
+secondaryBackgroundColor = "#111b24"
+textColor = "#e8f1f5"

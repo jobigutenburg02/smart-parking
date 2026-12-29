@@ -1,0 +1,5 @@
+# PaddleX pins opencv-contrib-python 4.10 and Ultralytics asks for
+# opencv-python-headless. Both install into the same cv2/ folder and overwrite
+# each other, so keep exactly one build that satisfies both.
+opencv-contrib-python==5.1.0.95
+opencv-python-headless ; python_version < "0"
