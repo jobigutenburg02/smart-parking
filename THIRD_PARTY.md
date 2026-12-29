@@ -12,6 +12,8 @@ The project itself is licensed under [AGPL-3.0](LICENSE). The parts below come f
 
 Changes to the photos: they were cropped, scaled, moved across the frame to make a video, and shown with overlays. The detector was trained on 10% of the dataset's training photos. The dataset itself is not included.
 
+The real car in the demo (`docs/images/demo.webp`, `docs/media/demo.mp4`) is not from the dataset. That footage was supplied by the project author and is not covered by the project's license.
+
 ## Installed separately
 
 | Package | License |

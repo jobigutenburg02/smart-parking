@@ -6,6 +6,20 @@ A local web app that reads number plates from recorded lane videos and runs a co
 
 > **Scope.** This is a locally tested, video-driven simulation of an edge camera. It has not been deployed on an ESP32, Raspberry Pi, Jetson or any other device. Payments and the barrier are simulated.
 
+## Demo
+
+One car at the entry lane, then at the exit lane. The recording shows the real app at normal speed.
+
+[![Demo: a car enters and gets a ticket, then its plate is matched at the exit](docs/images/demo.webp)](docs/media/demo.mp4)
+
+[Watch it as a video](docs/media/demo.mp4)
+
+1. **Entry:** the plate is read several times. After three equal reads it is accepted, and a parking ticket opens.
+2. **Exit:** the plate is matched to the open ticket. The fee is Rs 0, because the first 10 minutes are free.
+3. **Passage check:** in this run the passage line was set too low for the camera, and the plate did not cross it. The app therefore does not record the exit. It says so in the lane log and suggests a better height.
+
+Both runs use the same 6-second clip of a real car. The payment is simulated, and the barrier in the picture was filmed: the app does not control it.
+
 ## The problem
 
 A parking lane has to recognize each vehicle once, reliably, while it keeps moving. One frame is not enough: plates are small, blurred or partly hidden, and a single wrong character opens a session for the wrong vehicle. The results also have to arrive in time to act on them.
@@ -321,7 +335,7 @@ Then open http://localhost:8501. To keep experiments away from your records, put
 
 ### Try it with a recorded video
 
-1. Copy clips into `smart_parking/samples/`, or use **Upload** in the app. No video is included. To build the six-car clip used here, download the [dataset](https://universe.roboflow.com/roboflow-universe-projects/license-plate-recognition-rxg4e/dataset/6) in YOLOv8 format, so that `smart_parking/data/plate_detector/test/images` exists, and run `../.venv/bin/python tools/make_test_clip.py` from `smart_parking/`.
+1. Copy clips into `smart_parking/samples/`, or use **Upload** in the app. No sample clip is included. To build the six-car clip used here, download the [dataset](https://universe.roboflow.com/roboflow-universe-projects/license-plate-recognition-rxg4e/dataset/6) in YOLOv8 format, so that `smart_parking/data/plate_detector/test/images` exists, and run `../.venv/bin/python tools/make_test_clip.py` from `smart_parking/`.
 2. Choose **Entry**, pick the clip, press **Start inference** and then **Play**. Each vehicle gets a session.
 3. Switch to **Exit** and run it again. The receipt changes from unpaid to paid, and the exit is recorded at the passage line.
 4. If plates miss the zone, press **Edit zone** and drag it over their path.
